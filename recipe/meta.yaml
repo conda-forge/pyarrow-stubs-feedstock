@@ -1,5 +1,5 @@
 {% set name = "pyarrow-stubs" %}
-{% set version = "26.0.1.20261221" %}
+{% set version = "26.0.1.20261223" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pyarrow_stubs-{{ version }}.tar.gz
-  sha256: ac843ab21b0d38d3e7c463710cae5bc43a40222d9789c5a649845ada02495f52
+  sha256: 8d33c90e987e207e16f626567ba002e8f2a1ce79f77b2dd6e0a498bc9a911254
 
 build:
   noarch: python
